@@ -27,6 +27,22 @@ Run the Streamlit application:
 streamlit run app.py
 ```
 
+Quick start (recommended)
+
+- Windows (Powershell or cmd):
+
+```powershell
+call setup_env.bat
+call run_app.bat
+```
+
+- macOS / Linux:
+
+```bash
+bash setup_env.sh
+bash run_app.sh
+```
+
 ## Application Flow
 
 1.  **Data Overview**: Load the raw dataset and view basic statistics.
